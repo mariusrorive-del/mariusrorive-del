@@ -22,7 +22,7 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 
 #### Mathématiques
 
-Probabilités (espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire et logistique, séries temporelles) · Optimisation · Analyse numérique
+Probabilités (espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire et logistique, séries temporelles) · Optimisation · Analyse numérique (EDP, schémas d'Euler explicite et implicite)
 
 #### Outils
 

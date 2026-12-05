@@ -22,7 +22,7 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 #### Mathematics
 
-Probability (conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear and logistic regression, time series) · Optimization · Numerical analysis
+Probability (conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear and logistic regression, time series) · Optimization · Numerical analysis (PDEs, explicit and implicit Euler schemes)
 
 #### Tools
 
