@@ -24,6 +24,14 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 
 Probabilités (espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire et logistique, séries temporelles) · Optimisation · Analyse numérique (EDP, schémas d'Euler explicite et implicite)
 
+#### Machine learning
+
+Apprentissage supervisé (régression, classification, k plus proches voisins, arbres de décision, forêts aléatoires, SVM) · Validation (validation croisée, biais-variance, ridge et lasso) · Réseaux de neurones (perceptron multicouche, descente de gradient, rétropropagation) · Non supervisé (ACP, k-moyennes, clustering) · scikit-learn, pandas, NumPy
+
+#### Finance d'entreprise
+
+Valorisation (DCF, multiples, actif net corrigé) · Financement (capital, dette, obligations, WACC) · Analyse financière (états financiers, ratios) · Choix d'investissement (VAN, TRI, délai de récupération) · Gestion de portefeuille
+
 #### Outils
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git

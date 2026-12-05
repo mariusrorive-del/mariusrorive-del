@@ -24,6 +24,14 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 Probability (conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear and logistic regression, time series) · Optimization · Numerical analysis (PDEs, explicit and implicit Euler schemes)
 
+#### Machine learning
+
+Supervised learning (regression, classification, k-nearest neighbors, decision trees, random forests, SVM) · Validation (cross-validation, bias-variance, ridge and lasso) · Neural networks (multilayer perceptron, gradient descent, backpropagation) · Unsupervised learning (PCA, k-means, clustering) · scikit-learn, pandas, NumPy
+
+#### Corporate finance
+
+Valuation (DCF, multiples, adjusted net asset value) · Financing (equity, debt, bonds, WACC) · Financial analysis (financial statements, ratios) · Investment decisions (NPV, IRR, payback period) · Portfolio management
+
 #### Tools
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git
