@@ -3,7 +3,7 @@
 Applied Mathematics engineering student at INSA Toulouse (class of 2028).
 Quantitative finance, stochastic modeling, scientific computing.
 
-[rorive@insa-toulouse.fr](mailto:rorive@insa-toulouse.fr) · English · [Français](README.fr.md)
+Toulouse, France · [rorive@insa-toulouse.fr](mailto:rorive@insa-toulouse.fr) · English · [Français](README.fr.md)
 
 ---
 

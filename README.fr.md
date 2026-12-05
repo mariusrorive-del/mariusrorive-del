@@ -3,7 +3,7 @@
 Élève ingénieur en Mathématiques Appliquées à l'INSA Toulouse (promo 2028).
 Finance quantitative, modélisation stochastique, calcul scientifique.
 
-[rorive@insa-toulouse.fr](mailto:rorive@insa-toulouse.fr) · [English](README.md) · Français
+Toulouse, France · [rorive@insa-toulouse.fr](mailto:rorive@insa-toulouse.fr) · [English](README.md) · Français
 
 ---
 
