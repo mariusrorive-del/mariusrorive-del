@@ -13,7 +13,7 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 #### Completed projects
 
 - **Travelling salesman by simulated annealing**: Markov chains, Gibbs measures and cooling schedules, with Khanh-Hoang Duong ([report](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf), in French)
-- **Derivatives pricing**: Black–Scholes, Cox–Ross–Rubinstein and Heston models, Euler path simulation
+- **Derivatives pricing**: from the binomial model to Black–Scholes and Heston, Euler simulation in Python, with Meryem Es-Serghini and Lobna Kadire
 - **High-performance linear algebra**: parallel dense linear algebra with OpenMP and BLAS
 - **Statistical data analysis**: regression and statistical modeling in R and Python
 - **Database and web application**: PostgreSQL schema and Django site, deployed and hosted
