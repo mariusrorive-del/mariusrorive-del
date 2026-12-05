@@ -1,41 +1,72 @@
-## Marius Rorive
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-fr-dark.svg">
+    <img src="assets/header-fr-light.svg" alt="Marius Rorive — Élève ingénieur, INSA Toulouse — Finance quantitative et calcul scientifique" width="760">
+  </picture>
+</p>
 
-Élève ingénieur en Mathématiques Appliquées à l'INSA Toulouse (promo 2028).
-Finance quantitative, modélisation stochastique, calcul scientifique.
+<p align="center">
+  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <a href="README.md">English</a> | <b>Français</b>
+</p>
 
-Toulouse, France · [rorive@insa-toulouse.fr](mailto:rorive@insa-toulouse.fr) · [English](README.md) · Français
+<br>
 
----
+### Parcours
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-fr-dark.svg">
+    <img src="assets/timeline-fr-light.svg" alt="Frise : stage DIRSO 2021 ; stage Airbus oct. 2022 ; INSA Toulouse, mathématiques appliquées, 2023 ; stage données DMAé août 2024 ; concours d'éloquence INSA nov. 2025 et nov. 2026 ; diplôme d'ingénieur 2028" width="100%">
+  </picture>
+</p>
 
 ### Projets
 
-| Projet | Description |
-|---|---|
-| **Pricing de produits dérivés** | Modèles de Black–Scholes, Cox–Ross–Rubinstein et Heston ; simulation de processus stochastiques par schéma d'Euler ; options spread et volatilité ; valorisation DCF de titres non cotés. *Python* |
-| **Algèbre linéaire haute performance** | Algèbre linéaire dense parallélisée avec OpenMP et BLAS, optimisation du cache. *C, C++* |
-| **Analyse statistique** | Régression et modélisation statistique, rédigées sous forme de rapport scientifique. *R, Python, LaTeX* |
-| **Base de données et application web** | Schéma relationnel à contraintes complexes ; application full-stack conçue, déployée et hébergée. *PostgreSQL, Django* |
-| **Ballon-sonde** | Expérience de ballon stratosphérique en collaboration avec le CNRS. |
-| **Hydrogène dans l'aviation** | Étude technique sur l'intégration de l'hydrogène dans les avions. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Pricing de produits dérivés</b><br>
+      <sub><i>Python</i></sub><br><br>
+      Modèles de Black–Scholes, Cox–Ross–Rubinstein et Heston ; simulation de processus stochastiques par schéma d'Euler ;
+      options spread et volatilité ; valorisation DCF de titres non cotés.
+    </td>
+    <td width="50%" valign="top">
+      <b>Algèbre linéaire haute performance</b><br>
+      <sub><i>C, C++, OpenMP, BLAS</i></sub><br><br>
+      Algèbre linéaire dense parallélisée, avec optimisation du cache.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Analyse statistique</b><br>
+      <sub><i>R, Python, LaTeX</i></sub><br><br>
+      Régression et modélisation statistique, rédigées sous forme de rapport scientifique.
+    </td>
+    <td valign="top">
+      <b>Base de données et application web</b><br>
+      <sub><i>PostgreSQL, Django</i></sub><br><br>
+      Schéma relationnel à contraintes complexes ; application full-stack conçue, déployée et hébergée.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Ballon-sonde</b><br>
+      <sub><i>avec le CNRS</i></sub><br><br>
+      Expérience de ballon stratosphérique.
+    </td>
+    <td valign="top">
+      <b>Hydrogène dans l'aviation</b><br>
+      <sub><i>Étude technique</i></sub><br><br>
+      Intégration de l'hydrogène dans les avions.
+    </td>
+  </tr>
+</table>
 
 ### Compétences
 
-- **Langages** — Python (NumPy), C, C++, R, SQL, Java, Ada
-- **Finance quantitative** — calcul stochastique, pricing d'options, simulation de trajectoires, valorisation DCF
-- **Calcul scientifique** — OpenMP, BLAS, analyse numérique, optimisation
-- **Outils** — LaTeX, Quarto, Git, PostgreSQL, Django
-
-### Expérience
-
-- **DMAé** (Direction de la maintenance aéronautique), Bordeaux — Stage achats et analyse de données, août 2024
-- **Airbus**, Toulouse — Stage d'observation ingénieur, oct. 2022
-- **DIRSO** (Direction Interdépartementale des Routes Sud-Ouest) — Stage de découverte, 2021
-
-### Formation
-
-- **INSA Toulouse** — Diplôme d'ingénieur en Mathématiques Appliquées, 2023 – 2028
-- **Lycée Bellevue**, Toulouse — Baccalauréat, mention Très Bien, 2023
-
-### Activités
-
-- **Concours d'éloquence de l'INSA Toulouse** — novembre 2025 et novembre 2026
+<table>
+  <tr><td width="190"><b>Langages</b></td><td>Python (NumPy) · C · C++ · R · SQL · Java · Ada</td></tr>
+  <tr><td><b>Finance quantitative</b></td><td>Calcul stochastique · pricing d'options · simulation de trajectoires · valorisation DCF</td></tr>
+  <tr><td><b>Calcul scientifique</b></td><td>OpenMP · BLAS · analyse numérique · optimisation</td></tr>
+  <tr><td><b>Outils</b></td><td>LaTeX · Quarto · Git · PostgreSQL · Django</td></tr>
+</table>
