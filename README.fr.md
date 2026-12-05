@@ -33,6 +33,7 @@
       <sub><i>Bureau d'études INSA Toulouse · avec Khanh-Hoang Duong</i></sub><br><br>
       Recherche du plus court circuit par chaîne de Markov : mesures de Gibbs, Metropolis–Hastings, théorèmes de Geman et de Hajek ;
       schéma de refroidissement adaptatif en arctan ; contrainte de passage forcé ajoutée par pénalité ; simulations de 20 à 500 villes.
+      <br><br><a href="https://mariusrorive-del.github.io/rapport-recuit-simule.pdf">Lire le rapport (PDF) →</a>
     </td>
   </tr>
   <tr>

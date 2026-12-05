@@ -33,6 +33,7 @@
       <sub><i>INSA Toulouse research project · with Khanh-Hoang Duong</i></sub><br><br>
       Markov-chain optimization of the shortest tour through every city: Gibbs measures, Metropolis–Hastings,
       Geman and Hajek theorems; an adaptive arctan cooling schedule; a forced-visit constraint added as a penalty; simulations from 20 to 500 cities.
+      <br><br><a href="https://mariusrorive-del.github.io/rapport-recuit-simule.pdf">Read the report (PDF, in French) →</a>
     </td>
   </tr>
   <tr>
