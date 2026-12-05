@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">LinkedIn</a> &nbsp;·&nbsp; <b>English</b> | <a href="README.fr.md">Français</a>
+  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://mariusrorive-del.github.io">Website</a> &nbsp;·&nbsp; <b>English</b> | <a href="README.fr.md">Français</a>
 </p>
 
 <br>
