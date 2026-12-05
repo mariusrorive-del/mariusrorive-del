@@ -28,6 +28,14 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <b>Le voyageur de commerce, par recuit simulé</b><br>
+      <sub><i>Bureau d'études INSA Toulouse · avec Khanh-Hoang Duong</i></sub><br><br>
+      Recherche du plus court circuit par chaîne de Markov : mesures de Gibbs, Metropolis–Hastings, théorèmes de Geman et de Hajek ;
+      schéma de refroidissement adaptatif en arctan ; contrainte de passage forcé ajoutée par pénalité ; simulations de 20 à 500 villes.
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b>Pricing de produits dérivés</b><br>
       <sub><i>Python</i></sub><br><br>

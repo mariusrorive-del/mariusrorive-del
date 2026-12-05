@@ -28,6 +28,14 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <b>The travelling salesman, by simulated annealing</b><br>
+      <sub><i>INSA Toulouse research project · with Khanh-Hoang Duong</i></sub><br><br>
+      Markov-chain optimization of the shortest tour through every city: Gibbs measures, Metropolis–Hastings,
+      Geman and Hajek theorems; an adaptive arctan cooling schedule; a forced-visit constraint added as a penalty; simulations from 20 to 500 cities.
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b>Derivatives pricing</b><br>
       <sub><i>Python</i></sub><br><br>
