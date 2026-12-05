@@ -9,7 +9,7 @@ Quantitative finance, stochastic modeling, scientific computing.
 
 ### Projects
 
-| | |
+| Project | Description |
 |---|---|
 | **Derivatives pricing** | Black–Scholes, Cox–Ross–Rubinstein and Heston models; Euler-scheme simulation of stochastic processes; spread and volatility derivatives; DCF valuation of unlisted securities. *Python* |
 | **High-performance linear algebra** | Parallel dense linear algebra with OpenMP and BLAS, cache-aware optimization. *C, C++* |

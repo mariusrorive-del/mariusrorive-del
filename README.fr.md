@@ -9,7 +9,7 @@ Finance quantitative, modélisation stochastique, calcul scientifique.
 
 ### Projets
 
-| | |
+| Projet | Description |
 |---|---|
 | **Pricing de produits dérivés** | Modèles de Black–Scholes, Cox–Ross–Rubinstein et Heston ; simulation de processus stochastiques par schéma d'Euler ; options spread et volatilité ; valorisation DCF de titres non cotés. *Python* |
 | **Algèbre linéaire haute performance** | Algèbre linéaire dense parallélisée avec OpenMP et BLAS, optimisation du cache. *C, C++* |
