@@ -22,6 +22,6 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 #### Tools
 
-Python · C · C++ · R · SQL · Java · Ada · OpenMP · BLAS · LaTeX · Git
+Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/marius-rorive-71a400212/) · rorive@insa-toulouse.fr
