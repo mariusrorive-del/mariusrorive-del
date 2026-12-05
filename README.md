@@ -1,12 +1,14 @@
 <p align="center">
+  <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-en-dark.svg">
     <img src="assets/header-en-light.svg" alt="Marius Rorive — Engineering student, INSA Toulouse — Quantitative finance and scientific computing" width="760">
   </picture>
+  </a>
 </p>
 
 <p align="center">
-  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <b>English</b> | <a href="README.fr.md">Français</a>
+  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">LinkedIn</a> &nbsp;·&nbsp; <b>English</b> | <a href="README.fr.md">Français</a>
 </p>
 
 <br>
@@ -14,10 +16,12 @@
 ### Path
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-en-dark.svg">
     <img src="assets/timeline-en-light.svg" alt="Timeline: DIRSO intern 2021; Airbus intern Oct 2022; INSA Toulouse, Applied Mathematics, 2023; DMAé data intern Aug 2024; INSA public speaking competition Nov 2025 and Nov 2026; engineering degree 2028" width="100%">
   </picture>
+  </a>
 </p>
 
 ### Projects

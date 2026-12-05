@@ -1,12 +1,14 @@
 <p align="center">
+  <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-fr-dark.svg">
     <img src="assets/header-fr-light.svg" alt="Marius Rorive — Élève ingénieur, INSA Toulouse — Finance quantitative et calcul scientifique" width="760">
   </picture>
+  </a>
 </p>
 
 <p align="center">
-  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <a href="README.md">English</a> | <b>Français</b>
+  Toulouse, France &nbsp;·&nbsp; <a href="mailto:rorive@insa-toulouse.fr">rorive@insa-toulouse.fr</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">LinkedIn</a> &nbsp;·&nbsp; <a href="README.md">English</a> | <b>Français</b>
 </p>
 
 <br>
@@ -14,10 +16,12 @@
 ### Parcours
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/marius-rorive-71a400212/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-fr-dark.svg">
     <img src="assets/timeline-fr-light.svg" alt="Frise : stage DIRSO 2021 ; stage Airbus oct. 2022 ; INSA Toulouse, mathématiques appliquées, 2023 ; stage données DMAé août 2024 ; concours d'éloquence INSA nov. 2025 et nov. 2026 ; diplôme d'ingénieur 2028" width="100%">
   </picture>
+  </a>
 </p>
 
 ### Projets
