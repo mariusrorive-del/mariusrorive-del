@@ -20,6 +20,10 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 - **Ballon-sonde** : expérience de ballon stratosphérique avec le CNRS
 - **Hydrogène dans l'aviation** : étude technique présentée pendant mon stage chez Airbus
 
+#### Mathématiques
+
+Probabilités (espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire et logistique, séries temporelles) · Optimisation · Analyse numérique
+
 #### Outils
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git

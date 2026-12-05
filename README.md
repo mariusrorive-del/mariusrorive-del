@@ -20,6 +20,10 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 - **Weather balloon**: stratospheric balloon experiment with CNRS
 - **Hydrogen in aviation**: technical study presented during my Airbus internship
 
+#### Mathematics
+
+Probability (conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear and logistic regression, time series) · Optimization · Numerical analysis
+
 #### Tools
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git
