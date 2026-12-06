@@ -32,6 +32,10 @@ Apprentissage supervisé (régression, classification, k plus proches voisins, a
 
 NumPy · pandas · SciPy · Matplotlib · Plotly · scikit-learn · PyTorch · Django · Jupyter
 
+#### Librairies C/C++
+
+OpenMP · MPI · BLAS · STL · bibliothèque standard C
+
 #### Finance d'entreprise
 
 Valorisation (DCF, multiples, actif net corrigé) · Financement (capital, dette, obligations, WACC) · Analyse financière (états financiers, ratios) · Choix d'investissement (VAN, TRI, délai de récupération) · Gestion de portefeuille

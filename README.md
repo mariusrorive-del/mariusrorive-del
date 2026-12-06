@@ -32,6 +32,10 @@ Supervised learning (regression, classification, k-nearest neighbors, decision t
 
 NumPy · pandas · SciPy · Matplotlib · Plotly · scikit-learn · PyTorch · Django · Jupyter
 
+#### C/C++ libraries
+
+OpenMP · MPI · BLAS · STL · C standard library
+
 #### Corporate finance
 
 Valuation (DCF, multiples, adjusted net asset value) · Financing (equity, debt, bonds, WACC) · Financial analysis (financial statements, ratios) · Investment decisions (NPV, IRR, payback period) · Portfolio management
