@@ -51,6 +51,10 @@ OpenMP · MPI · BLAS · STL · bibliothèque standard C
 
 Valorisation (DCF, multiples, actif net corrigé) · Financement (capital, dette, obligations, WACC) · Analyse financière (états financiers, ratios) · Choix d'investissement (VAN, TRI, délai de récupération) · Gestion de portefeuille
 
+#### Engagement associatif
+
+Bénévolat de quelques heures dans un refuge animalier près d'Aix · Tutorat avec la Cordée de la Réussite O'Talents, tous les samedis matin de 2019 à 2023
+
 #### Outils
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
