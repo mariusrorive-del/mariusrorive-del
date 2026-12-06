@@ -2,7 +2,7 @@
 
 Élève ingénieur en 4ᵉ année de **Mathématiques Appliquées** à l'**INSA Toulouse** (promo 2028).
 
-Je travaille sur la modélisation stochastique, les méthodes numériques et le calcul haute performance, et sur leurs applications aux modèles d'IA.
+Je travaille sur la modélisation stochastique, les méthodes numériques et le calcul haute performance, et sur leurs applications aux grands modèles de langage (LLM).
 
 **Portfolio :** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (français, anglais) · [English version](README.md)
 
@@ -12,7 +12,7 @@ Je cherche un stage de début juin à septembre 2027, de préférence à l'étra
 
 #### Projets en cours
 
-- **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)** : vérification formelle de fonctions C assistée par IA ; un modèle de langage propose les spécifications, un solveur SMT les prouve ou fournit un contre-exemple
+- **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)** : vérification formelle de fonctions C assistée par un LLM ; un modèle de langage propose les spécifications, un solveur SMT les prouve ou fournit un contre-exemple
 - **[Mini-LLM](https://github.com/mariusrorive-del/mini-llm)** : petit modèle de langage de type GPT, codé et entraîné depuis zéro en PyTorch, pour comprendre l'attention et l'entraînement des transformeurs
 
 #### Projets terminés

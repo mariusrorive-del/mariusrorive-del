@@ -2,7 +2,7 @@
 
 4th-year engineering student in **Applied Mathematics** at **INSA Toulouse** (class of 2028).
 
-I work on stochastic modeling, numerical methods and high-performance computing, and on how they apply to AI models.
+I work on stochastic modeling, numerical methods and high-performance computing, and on how they apply to large language models (LLMs).
 
 **Portfolio:** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (Français, English) · [Version française](README.fr.md)
 
@@ -12,7 +12,7 @@ I am looking for an internship from early June to September 2027, preferably abr
 
 #### Ongoing projects
 
-- **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)**: AI-assisted formal verification of C functions; a language model proposes the specifications, an SMT solver proves them or returns a counterexample
+- **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)**: LLM-assisted formal verification of C functions; a language model proposes the specifications, an SMT solver proves them or returns a counterexample
 - **[Mini-LLM](https://github.com/mariusrorive-del/mini-llm)**: small GPT-style language model, written and trained from scratch in PyTorch, to understand attention and how transformers are trained
 
 #### Completed projects
