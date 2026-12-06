@@ -22,7 +22,7 @@ Je cherche un stage de début juin à septembre 2027, de préférence à l'étra
 - **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (projet de groupe INSA, 7 élèves) : jeu sur grille en Python, architecture modèle-vue-contrôleur, développé avec pull requests, revue de code, pytest et GitHub Actions, un projet qui montre ma capacité à travailler en équipe ; ma part : ennemis et système de tours, niveaux du chapitre 2, chaîne de livraison
 - **[Modèle de Heston](https://github.com/mariusrorive-del/heston)** (projet personnel) : notebook Python sur la volatilité stochastique ; simulation, prix d'un call par Fourier et Monte-Carlo, smile de volatilité
 - **Algèbre linéaire haute performance** : algèbre linéaire dense parallélisée avec OpenMP et BLAS
-- **Analyse statistique** : régression et modélisation statistique en R et Python
+- **Analyse de données** : profils des adhérents d'une salle de sport, ACP et classification en R, avec Nordine Ben Omar et Emmanuel-Prince Kamana ([résumé en 2 pages](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf))
 - **Base de données et application web** : schéma PostgreSQL et site Django, déployé et hébergé
 - **Ballon-sonde** : expérience de ballon stratosphérique avec le CNRS
 - **Hydrogène dans l'aviation** : étude technique présentée pendant mon stage chez Airbus

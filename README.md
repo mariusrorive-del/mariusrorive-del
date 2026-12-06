@@ -22,7 +22,7 @@ I am looking for an internship from early June to September 2027, preferably abr
 - **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (INSA group project, 7 students): grid game in Python with a model-view-controller design, built with pull requests, code review, pytest and GitHub Actions, a project that shows my ability to work in a team; my part covered the enemies and turn system, chapter 2 levels and the delivery workflow
 - **[Heston model](https://github.com/mariusrorive-del/heston)** (personal project): Python notebook on stochastic volatility; simulation, call price by Fourier and Monte Carlo, volatility smile
 - **High-performance linear algebra**: parallel dense linear algebra with OpenMP and BLAS
-- **Statistical data analysis**: regression and statistical modeling in R and Python
+- **Data analysis**: member profiles in a gym, PCA and clustering in R, with Nordine Ben Omar and Emmanuel-Prince Kamana ([2-page summary](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf), in French)
 - **Database and web application**: PostgreSQL schema and Django site, deployed and hosted
 - **Weather balloon**: stratospheric balloon experiment with CNRS
 - **Hydrogen in aviation**: technical study presented during my Airbus internship
