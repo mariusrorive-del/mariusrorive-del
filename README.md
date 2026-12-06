@@ -6,6 +6,10 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 **Portfolio:** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (Français, English) · [Version française](README.fr.md)
 
+#### Internship search
+
+I am looking for an internship from early June to September 2027, preferably abroad.
+
 #### Ongoing project
 
 - **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)**: AI-assisted formal verification of C functions; a language model proposes the specifications, an SMT solver proves them or returns a counterexample
