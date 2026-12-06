@@ -4,7 +4,7 @@
 
 Je travaille sur la modélisation stochastique, les méthodes numériques et le calcul haute performance, et sur leurs applications aux grands modèles de langage (LLM).
 
-**Portfolio :** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (français, anglais) · [Tous les projets en détail](https://mariusrorive-del.github.io/projets.html) · [English version](README.md)
+**Portfolio :** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (français, anglais) · [Tous les projets en détail](https://mariusrorive-del.github.io/projets.html) · [Compétences](https://mariusrorive-del.github.io/competences.html) · [English version](README.md)
 
 #### Recherche de stage
 

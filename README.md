@@ -4,7 +4,7 @@
 
 I work on stochastic modeling, numerical methods and high-performance computing, and on how they apply to large language models (LLMs).
 
-**Portfolio:** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (Français, English) · [All projects in detail](https://mariusrorive-del.github.io/projets.html) · [Version française](README.fr.md)
+**Portfolio:** [mariusrorive-del.github.io](https://mariusrorive-del.github.io) (Français, English) · [All projects in detail](https://mariusrorive-del.github.io/projets.html) · [Skills](https://mariusrorive-del.github.io/competences.html) · [Version française](README.fr.md)
 
 #### Internship search
 
