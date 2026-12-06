@@ -14,6 +14,7 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 
 - **Voyageur de commerce par recuit simulé** : chaînes de Markov, mesures de Gibbs et schémas de refroidissement, avec Khanh-Hoang Duong ([résumé en 2 pages](https://mariusrorive-del.github.io/resume-recuit-simule.pdf), [rapport complet](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf))
 - **Pricing de produits dérivés** : du modèle binomial à Black–Scholes et Heston, simulation par Euler en Python, avec Meryem Es-Serghini et Lobna Kadire ([synthèse en 5 pages](https://mariusrorive-del.github.io/synthese-finance.pdf))
+- **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (projet de groupe INSA, 7 élèves) : jeu sur grille en Python, architecture modèle-vue-contrôleur, développé avec pull requests, revue de code, pytest et GitHub Actions ; ma part : ennemis et système de tours, niveaux du chapitre 2, chaîne de livraison
 - **[Modèle de Heston](https://github.com/mariusrorive-del/heston)** (projet personnel) : notebook Python sur la volatilité stochastique ; simulation, prix d'un call par Fourier et Monte-Carlo, smile de volatilité
 - **Algèbre linéaire haute performance** : algèbre linéaire dense parallélisée avec OpenMP et BLAS
 - **Analyse statistique** : régression et modélisation statistique en R et Python
@@ -24,6 +25,10 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 #### Mathématiques
 
 Probabilités (théorèmes de convergence, espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire, modèle linéaire généralisé, régression logistique, séries temporelles) · Optimisation · Analyse numérique (EDP, schémas d'Euler explicite et implicite)
+
+#### Physique et chimie
+
+Physique générale · Thermodynamique · Chimie générale · Intérêt pour l'électricité et l'électronique
 
 #### Machine learning
 
@@ -43,6 +48,6 @@ Valorisation (DCF, multiples, actif net corrigé) · Financement (capital, dette
 
 #### Outils
 
-Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git
+Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions)
 
 **Contact :** [LinkedIn](https://www.linkedin.com/in/marius-rorive-71a400212/) · rorive@insa-toulouse.fr

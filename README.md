@@ -14,6 +14,7 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 - **Travelling salesman by simulated annealing**: Markov chains, Gibbs measures and cooling schedules, with Khanh-Hoang Duong ([2-page summary](https://mariusrorive-del.github.io/resume-recuit-simule.pdf), [full report](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf), in French)
 - **Derivatives pricing**: from the binomial model to Black–Scholes and Heston, Euler simulation in Python, with Meryem Es-Serghini and Lobna Kadire ([5-page summary](https://mariusrorive-del.github.io/synthese-finance.pdf), in French)
+- **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (INSA group project, 7 students): grid game in Python with a model-view-controller design, built with pull requests, code review, pytest and GitHub Actions; my part covered the enemies and turn system, chapter 2 levels and the delivery workflow
 - **[Heston model](https://github.com/mariusrorive-del/heston)** (personal project): Python notebook on stochastic volatility; simulation, call price by Fourier and Monte Carlo, volatility smile
 - **High-performance linear algebra**: parallel dense linear algebra with OpenMP and BLAS
 - **Statistical data analysis**: regression and statistical modeling in R and Python
@@ -24,6 +25,10 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 #### Mathematics
 
 Probability (convergence theorems, conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear regression, generalized linear models, logistic regression, time series) · Optimization · Numerical analysis (PDEs, explicit and implicit Euler schemes)
+
+#### Physics and chemistry
+
+General physics · Thermodynamics · General chemistry · Interest in electricity and electronics
 
 #### Machine learning
 
@@ -43,6 +48,6 @@ Valuation (DCF, multiples, adjusted net asset value) · Financing (equity, debt,
 
 #### Tools
 
-Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git
+Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/marius-rorive-71a400212/) · rorive@insa-toulouse.fr
