@@ -13,7 +13,8 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 #### Projets terminés
 
 - **Voyageur de commerce par recuit simulé** : chaînes de Markov, mesures de Gibbs et schémas de refroidissement, avec Khanh-Hoang Duong ([résumé en 2 pages](https://mariusrorive-del.github.io/resume-recuit-simule.pdf), [rapport complet](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf))
-- **Pricing de produits dérivés** : du modèle binomial à Black–Scholes et Heston, simulation par Euler en Python, avec Meryem Es-Serghini et Lobna Kadire ([synthèse en 5 pages](https://mariusrorive-del.github.io/synthese-finance.pdf), [notebook Heston](https://github.com/mariusrorive-del/heston/blob/main/heston.ipynb))
+- **Pricing de produits dérivés** : du modèle binomial à Black–Scholes et Heston, simulation par Euler en Python, avec Meryem Es-Serghini et Lobna Kadire ([synthèse en 5 pages](https://mariusrorive-del.github.io/synthese-finance.pdf))
+- **[Modèle de Heston](https://github.com/mariusrorive-del/heston)** (projet personnel) : notebook Python sur la volatilité stochastique ; simulation, prix d'un call par Fourier et Monte-Carlo, smile de volatilité
 - **Algèbre linéaire haute performance** : algèbre linéaire dense parallélisée avec OpenMP et BLAS
 - **Analyse statistique** : régression et modélisation statistique en R et Python
 - **Base de données et application web** : schéma PostgreSQL et site Django, déployé et hébergé
