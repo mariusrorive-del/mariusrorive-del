@@ -26,9 +26,9 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 
 Probabilités (théorèmes de convergence, espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire, modèle linéaire généralisé, régression logistique, séries temporelles) · Optimisation · Analyse numérique (EDP, schémas d'Euler explicite et implicite)
 
-#### Physique et chimie
+#### Sciences de l'ingénieur
 
-Physique générale · Thermodynamique · Chimie générale · Intérêt pour l'électricité et l'électronique
+Physique générale · Thermodynamique · Chimie générale · Bases du dessin industriel · Intérêt pour l'électricité et l'électronique
 
 #### Machine learning
 

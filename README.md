@@ -26,9 +26,9 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 Probability (convergence theorems, conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear regression, generalized linear models, logistic regression, time series) · Optimization · Numerical analysis (PDEs, explicit and implicit Euler schemes)
 
-#### Physics and chemistry
+#### Engineering sciences
 
-General physics · Thermodynamics · General chemistry · Interest in electricity and electronics
+General physics · Thermodynamics · General chemistry · Basics of technical drawing · Interest in electricity and electronics
 
 #### Machine learning
 
