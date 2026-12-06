@@ -19,7 +19,7 @@ Je cherche un stage de début juin à septembre 2027, de préférence à l'étra
 
 - **Voyageur de commerce par recuit simulé** : chaînes de Markov, mesures de Gibbs et schémas de refroidissement, avec Khanh-Hoang Duong ([résumé en 2 pages](https://mariusrorive-del.github.io/resume-recuit-simule.pdf), [rapport complet](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf))
 - **Pricing de produits dérivés** : du modèle binomial à Black–Scholes et Heston, simulation par Euler en Python, avec Meryem Es-Serghini et Lobna Kadire ([synthèse en 5 pages](https://mariusrorive-del.github.io/synthese-finance.pdf))
-- **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (projet de groupe INSA, 7 élèves) : jeu sur grille en Python, architecture modèle-vue-contrôleur, développé avec pull requests, revue de code, pytest et GitHub Actions ; ma part : ennemis et système de tours, niveaux du chapitre 2, chaîne de livraison
+- **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (projet de groupe INSA, 7 élèves) : jeu sur grille en Python, architecture modèle-vue-contrôleur, développé avec pull requests, revue de code, pytest et GitHub Actions, un projet qui montre ma capacité à travailler en équipe ; ma part : ennemis et système de tours, niveaux du chapitre 2, chaîne de livraison
 - **[Modèle de Heston](https://github.com/mariusrorive-del/heston)** (projet personnel) : notebook Python sur la volatilité stochastique ; simulation, prix d'un call par Fourier et Monte-Carlo, smile de volatilité
 - **Algèbre linéaire haute performance** : algèbre linéaire dense parallélisée avec OpenMP et BLAS
 - **Analyse statistique** : régression et modélisation statistique en R et Python
