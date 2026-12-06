@@ -16,8 +16,8 @@ I am looking for an internship from early June to September 2027, preferably abr
 
 #### Completed projects
 
-- **Travelling salesman by simulated annealing**: Markov chains, Gibbs measures and cooling schedules, with Khanh-Hoang Duong ([2-page summary](https://mariusrorive-del.github.io/resume-recuit-simule.pdf), [full report](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf), in French)
-- **Derivatives pricing**: from the binomial model to Black–Scholes and Heston, Euler simulation in Python, with Meryem Es-Serghini and Lobna Kadire ([5-page summary](https://mariusrorive-del.github.io/synthese-finance.pdf), in French)
+- **Travelling salesman by simulated annealing**: Markov chains, Gibbs measures and cooling schedules, with Khanh-Hoang Duong ([2-page summary](https://mariusrorive-del.github.io/resume-recuit-simule-en.pdf), [full report](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf) in French)
+- **Derivatives pricing**: from the binomial model to Black–Scholes and Heston, Euler simulation in Python, with Meryem Es-Serghini and Lobna Kadire ([5-page summary](https://mariusrorive-del.github.io/synthese-finance-en.pdf))
 - **[Gridworld](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD)** (INSA group project, 7 students): grid game in Python with a model-view-controller design, built with pull requests, code review, pytest and GitHub Actions; my part covered the enemies and turn system, chapter 2 levels and the delivery workflow
 - **[Heston model](https://github.com/mariusrorive-del/heston)** (personal project): Python notebook on stochastic volatility; simulation, call price by Fourier and Monte Carlo, volatility smile
 - **High-performance linear algebra**: parallel dense linear algebra with OpenMP and BLAS
