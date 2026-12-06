@@ -48,6 +48,6 @@ Valuation (DCF, multiples, adjusted net asset value) · Financing (equity, debt,
 
 #### Tools
 
-Python · C · C++ · R · SQL · PHP · Java · Ada · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions)
+Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/marius-rorive-71a400212/) · rorive@insa-toulouse.fr
