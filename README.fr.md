@@ -10,9 +10,10 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 
 Je cherche un stage de début juin à septembre 2027, de préférence à l'étranger.
 
-#### Projet en cours
+#### Projets en cours
 
 - **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)** : vérification formelle de fonctions C assistée par IA ; un modèle de langage propose les spécifications, un solveur SMT les prouve ou fournit un contre-exemple
+- **Mini-LLM** : petit modèle de langage de type GPT, codé et entraîné depuis zéro en PyTorch, pour comprendre l'attention et l'entraînement des transformeurs
 
 #### Projets terminés
 
