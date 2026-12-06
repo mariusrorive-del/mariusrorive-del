@@ -26,7 +26,11 @@ Probability (conditional expectation, martingales, Markov chains, Brownian motio
 
 #### Machine learning
 
-Supervised learning (regression, classification, k-nearest neighbors, decision trees, random forests, SVM) · Validation (cross-validation, bias-variance, ridge and lasso) · Neural networks (multilayer perceptron, gradient descent, backpropagation) · Unsupervised learning (PCA, k-means, clustering) · scikit-learn, pandas, NumPy
+Supervised learning (regression, classification, k-nearest neighbors, decision trees, random forests, SVM) · Validation (cross-validation, bias-variance, ridge and lasso) · Neural networks (multilayer perceptron, gradient descent, backpropagation) · Unsupervised learning (PCA, k-means, clustering) · scikit-learn, PyTorch
+
+#### Python libraries
+
+NumPy · pandas · SciPy · Matplotlib · Plotly · scikit-learn · PyTorch · Django · Jupyter
 
 #### Corporate finance
 

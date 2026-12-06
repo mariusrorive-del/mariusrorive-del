@@ -26,7 +26,11 @@ Probabilités (espérance conditionnelle, martingales, chaînes de Markov, mouve
 
 #### Machine learning
 
-Apprentissage supervisé (régression, classification, k plus proches voisins, arbres de décision, forêts aléatoires, SVM) · Validation (validation croisée, biais-variance, ridge et lasso) · Réseaux de neurones (perceptron multicouche, descente de gradient, rétropropagation) · Non supervisé (ACP, k-moyennes, clustering) · scikit-learn, pandas, NumPy
+Apprentissage supervisé (régression, classification, k plus proches voisins, arbres de décision, forêts aléatoires, SVM) · Validation (validation croisée, biais-variance, ridge et lasso) · Réseaux de neurones (perceptron multicouche, descente de gradient, rétropropagation) · Non supervisé (ACP, k-moyennes, clustering) · scikit-learn, PyTorch
+
+#### Librairies Python
+
+NumPy · pandas · SciPy · Matplotlib · Plotly · scikit-learn · PyTorch · Django · Jupyter
 
 #### Finance d'entreprise
 
