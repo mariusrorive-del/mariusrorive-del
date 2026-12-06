@@ -13,7 +13,7 @@ I am looking for an internship from early June to September 2027, preferably abr
 #### Ongoing projects
 
 - **[VerifAI](https://mariusrorive-del.github.io/ia.html#verifai)**: AI-assisted formal verification of C functions; a language model proposes the specifications, an SMT solver proves them or returns a counterexample
-- **Mini-LLM**: small GPT-style language model, written and trained from scratch in PyTorch, to understand attention and how transformers are trained
+- **[Mini-LLM](https://github.com/mariusrorive-del/mini-llm)**: small GPT-style language model, written and trained from scratch in PyTorch, to understand attention and how transformers are trained
 
 #### Completed projects
 
