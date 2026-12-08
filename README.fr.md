@@ -23,13 +23,13 @@ Je cherche un stage de début juin à septembre 2027, de préférence à l'étra
 - **[Modèle de Heston](https://github.com/mariusrorive-del/heston)** (projet personnel) : notebook Python sur la volatilité stochastique ; simulation, prix d'un call par Fourier et Monte-Carlo, smile de volatilité
 - **Algèbre linéaire haute performance** : algèbre linéaire dense parallélisée avec OpenMP et BLAS
 - **Analyse de données** : profils des adhérents d'une salle de sport, ACP et classification en R, avec Nordine Ben Omar et Emmanuel-Prince Kamana ([résumé en 2 pages](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf))
-- **Base de données et application web** (projet personnel) : schéma PostgreSQL et site Django, déployé et hébergé
+- **Base de données et application web** (projet personnel) : schéma PostgreSQL et site codé en Django et en PHP, déployé et hébergé
 - **Ballon-sonde** : expérience de ballon stratosphérique avec le CNRS
 - **Hydrogène dans l'aviation** : étude technique présentée pendant mon stage chez Airbus
 
 #### Mathématiques
 
-Probabilités (théorèmes de convergence, espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire, modèle linéaire généralisé, régression logistique, séries temporelles) · Optimisation · Analyse numérique (EDP, schémas d'Euler explicite et implicite)
+Probabilités (théorèmes de convergence, espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire, modèle linéaire généralisé, régression logistique, séries temporelles) · Optimisation · Analyse numérique (EDO : différents modèles, portraits de phase ; EDP par différences finies ; schémas d'Euler explicite et implicite)
 
 #### Sciences de l'ingénieur
 
@@ -61,6 +61,6 @@ Handball pendant une dizaine d'années, avec une formation d'arbitrage · Muscul
 
 #### Outils
 
-Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
+Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · C# et Swift (débutant) · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
 
 **Contact :** [LinkedIn](https://www.linkedin.com/in/marius-rorive-71a400212/) · rorive@insa-toulouse.fr

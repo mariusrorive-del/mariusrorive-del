@@ -23,13 +23,13 @@ I am looking for an internship from early June to September 2027, preferably abr
 - **[Heston model](https://github.com/mariusrorive-del/heston)** (personal project): Python notebook on stochastic volatility; simulation, call price by Fourier and Monte Carlo, volatility smile
 - **High-performance linear algebra**: parallel dense linear algebra with OpenMP and BLAS
 - **Data analysis**: member profiles in a gym, PCA and clustering in R, with Nordine Ben Omar and Emmanuel-Prince Kamana ([2-page summary](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf), in French)
-- **Database and web application** (personal project): PostgreSQL schema and Django site, deployed and hosted
+- **Database and web application** (personal project): PostgreSQL schema and a site coded in Django and PHP, deployed and hosted
 - **Weather balloon**: stratospheric balloon experiment with CNRS
 - **Hydrogen in aviation**: technical study presented during my Airbus internship
 
 #### Mathematics
 
-Probability (convergence theorems, conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear regression, generalized linear models, logistic regression, time series) · Optimization · Numerical analysis (PDEs, explicit and implicit Euler schemes)
+Probability (convergence theorems, conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear regression, generalized linear models, logistic regression, time series) · Optimization · Numerical analysis (ODEs: various models, phase portraits; PDEs by finite differences; explicit and implicit Euler schemes)
 
 #### Engineering sciences
 
@@ -61,6 +61,6 @@ Handball for about ten years, including refereeing training · Strength training
 
 #### Tools
 
-Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
+Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · C# and Swift (beginner) · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/marius-rorive-71a400212/) · rorive@insa-toulouse.fr
