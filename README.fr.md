@@ -57,7 +57,7 @@ Bénévolat de quelques heures dans un refuge animalier près d'Aix · Tutorat a
 
 #### Sport
 
-Handball pendant une dizaine d'années · Musculation
+Handball pendant une dizaine d'années, avec une formation d'arbitre · Musculation
 
 #### Outils
 
