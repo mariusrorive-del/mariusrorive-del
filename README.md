@@ -55,6 +55,10 @@ Valuation (DCF, multiples, adjusted net asset value) · Financing (equity, debt,
 
 A few hours of volunteer work at an animal shelter near Aix · Tutoring with the Cordée de la Réussite O'Talents programme, every Saturday morning from 2019 to 2023
 
+#### Sport
+
+Handball for about ten years · Strength training
+
 #### Tools
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel

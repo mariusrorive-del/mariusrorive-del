@@ -55,6 +55,10 @@ Valorisation (DCF, multiples, actif net corrigé) · Financement (capital, dette
 
 Bénévolat de quelques heures dans un refuge animalier près d'Aix · Tutorat avec la Cordée de la Réussite O'Talents, tous les samedis matin de 2019 à 2023
 
+#### Sport
+
+Handball pendant une dizaine d'années · Musculation
+
 #### Outils
 
 Python · C · C++ · R · SQL · PHP · Java · Ada · VBA · OpenMP · BLAS · LaTeX · Git · GitHub (pull requests, Actions) · Excel
