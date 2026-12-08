@@ -57,7 +57,7 @@ A few hours of volunteer work at an animal shelter near Aix · Tutoring with the
 
 #### Sport
 
-Handball for about ten years, including referee training · Strength training
+Handball for about ten years, including refereeing training · Strength training
 
 #### Tools
 
