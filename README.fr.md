@@ -23,7 +23,7 @@ Je cherche un stage de début juin à septembre 2027, de préférence à l'étra
 - **[Modèle de Heston](https://github.com/mariusrorive-del/heston)** (projet personnel) : notebook Python sur la volatilité stochastique ; simulation, prix d'un call par Fourier et Monte-Carlo, smile de volatilité
 - **Algèbre linéaire haute performance** : algèbre linéaire dense parallélisée avec OpenMP et BLAS
 - **Analyse de données** : profils des adhérents d'une salle de sport, ACP et classification en R, avec Nordine Ben Omar et Emmanuel-Prince Kamana ([résumé en 2 pages](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf))
-- **Base de données et application web** : schéma PostgreSQL et site Django, déployé et hébergé
+- **Base de données et application web** (projet personnel) : schéma PostgreSQL et site Django, déployé et hébergé
 - **Ballon-sonde** : expérience de ballon stratosphérique avec le CNRS
 - **Hydrogène dans l'aviation** : étude technique présentée pendant mon stage chez Airbus
 
