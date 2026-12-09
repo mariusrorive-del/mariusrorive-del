@@ -53,7 +53,7 @@ Valorisation (DCF, multiples, actif net corrigé) · Financement (capital, dette
 
 #### Droit
 
-Introduction au droit
+Introduction au droit : droit administratif, pénal, civil et commercial
 
 #### Engagement associatif
 

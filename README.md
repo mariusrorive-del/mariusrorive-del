@@ -53,7 +53,7 @@ Valuation (DCF, multiples, adjusted net asset value) · Financing (equity, debt,
 
 #### Law
 
-Introduction to law
+Introduction to law: administrative, criminal, civil and commercial law
 
 #### Volunteering
 
