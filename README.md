@@ -8,7 +8,7 @@ I work on stochastic modeling, numerical methods and high-performance computing,
 
 #### Internship search
 
-I am looking for an internship from early June to September 2027, preferably abroad, and I am ready to apply for a work visa.
+I am looking for an internship from early June to September 2027, preferably in the United States, Canada, the UK or Switzerland, and I am ready to apply for a work visa.
 
 #### Ongoing projects
 

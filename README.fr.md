@@ -8,7 +8,7 @@ Je travaille sur la modélisation stochastique, les méthodes numériques et le 
 
 #### Recherche de stage
 
-Je cherche un stage de début juin à septembre 2027, de préférence à l'étranger, et je suis prêt à faire une demande de visa de travail.
+Je cherche un stage de début juin à septembre 2027, de préférence aux États-Unis, au Canada, au Royaume-Uni ou en Suisse, et je suis prêt à faire une demande de visa de travail.
 
 #### Projets en cours
 
