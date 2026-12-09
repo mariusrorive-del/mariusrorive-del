@@ -29,7 +29,7 @@ Je cherche un stage de début juin à septembre 2027, de préférence à l'étra
 
 #### Mathématiques
 
-Probabilités (théorèmes de convergence, espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire, modèle linéaire généralisé, régression logistique, séries temporelles) · Optimisation · Analyse numérique (équations non linéaires à une ou plusieurs variables ; EDO : différents modèles, portraits de phase ; EDP par différences finies ; schémas d'Euler explicite et implicite) · Traitement du signal (transformées de Fourier et de Laplace) · Topologie (espaces métriques et vectoriels normés, compacité, complétude)
+Probabilités (théorèmes de convergence, espérance conditionnelle, martingales, chaînes de Markov, mouvement brownien, calcul stochastique) · Statistique (tests d'hypothèse, ANOVA, régression linéaire, modèle linéaire généralisé, régression logistique, séries temporelles) · Optimisation · Analyse numérique (équations non linéaires à une ou plusieurs variables ; EDO : différents modèles, portraits de phase ; EDP par différences finies ; schémas d'Euler explicite et implicite, erreur de troncature et stabilité) · Traitement du signal (transformées de Fourier et de Laplace) · Topologie (espaces métriques et vectoriels normés, compacité, complétude)
 
 #### Sciences de l'ingénieur
 
