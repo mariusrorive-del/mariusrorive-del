@@ -29,7 +29,7 @@ I am looking for an internship from early June to September 2027, preferably in 
 
 #### Mathematics
 
-Probability (convergence theorems, conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear regression, generalized linear models, logistic regression, time series) · Optimization · Numerical analysis (nonlinear equations in one or several variables; ODEs: various models, phase portraits; PDEs by finite differences; explicit and implicit Euler schemes, truncation error and stability) · Signal processing (Fourier and Laplace transforms) · Topology (metric and normed vector spaces, compactness, completeness)
+Probability (convergence theorems, conditional expectation, martingales, Markov chains, Brownian motion, stochastic calculus) · Statistics (hypothesis testing, ANOVA, linear regression, generalized linear models, logistic regression, time series) · Optimization · Numerical analysis (nonlinear equations in one or several variables; ODEs: various models, phase portraits; PDEs by finite differences; explicit and implicit Euler schemes, truncation error and stability) · Signal processing (Fourier and Laplace transforms) · Topology (metric and normed vector spaces, compactness, completeness) · Linear and bilinear algebra
 
 #### Engineering sciences
 
