@@ -31,8 +31,12 @@
 | **Recuit simulé**<br><sub>INSA · avec Khanh-Hoang Duong</sub> | Le voyageur de commerce par chaînes de Markov, mesures de Gibbs et schémas de refroidissement | [Démo](https://mariusrorive-del.github.io/projets.html#recuit) · [Résumé](https://mariusrorive-del.github.io/resume-recuit-simule.pdf) · [Rapport](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf) |
 | **Pricing de produits dérivés**<br><sub>INSA · avec Meryem Es-Serghini et Lobna Kadire</sub> | Du modèle binomial à Black–Scholes et Heston, avec une simulation par Euler en Python | [Démo](https://mariusrorive-del.github.io/projets.html#pricing) · [Synthèse](https://mariusrorive-del.github.io/synthese-finance.pdf) |
 | **Analyse de données**<br><sub>INSA · avec Nordine Ben Omar et Emmanuel-Prince Kamana</sub> | Profils des adhérents d'une salle de sport : ACP et classification en R | [Résumé](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf) |
+| **Algèbre linéaire haute performance**<br><sub>C · OpenMP · BLAS</sub> | Algèbre linéaire dense parallélisée | |
+| **Base de données et application web**<br><sub>personnel</sub> | Une base relationnelle à contraintes complexes et le site qui va avec, codé en Django et en PHP, déployé et hébergé | [Détails](https://mariusrorive-del.github.io/projets.html#web) |
+| **L'hydrogène dans l'aviation**<br><sub>stage chez Airbus · 2022</sub> | Comment intégrer l'hydrogène dans les avions de ligne : une étude technique, rédigée et présentée | [Détails](https://mariusrorive-del.github.io/projets.html#hydrogene) |
+| **Ballon-sonde**<br><sub>avec le CNRS</sub> | Une expérience de ballon stratosphérique | [Détails](https://mariusrorive-del.github.io/projets.html#ballon) |
 
-Et aussi : **algèbre linéaire haute performance** (algèbre linéaire dense parallélisée avec OpenMP et BLAS) · une **base de données et application web** (PostgreSQL, Django et PHP, déployée et hébergée) · une expérience de **ballon-sonde** avec le CNRS · une étude sur **l'hydrogène dans l'aviation**, présentée pendant mon stage chez Airbus.
+<sub>Chaque projet en détail, avec sa méthode et la vérification de ses résultats : [mariusrorive-del.github.io/projets.html](https://mariusrorive-del.github.io/projets.html)</sub>
 
 ### Boîte à outils
 

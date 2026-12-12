@@ -31,8 +31,12 @@
 | **Simulated annealing**<br><sub>INSA · with Khanh-Hoang Duong</sub> | The travelling salesman by Markov chains, Gibbs measures and cooling schedules | [Demo](https://mariusrorive-del.github.io/projets.html#recuit) · [Summary](https://mariusrorive-del.github.io/resume-recuit-simule-en.pdf) · [Report, in French](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf) |
 | **Derivatives pricing**<br><sub>INSA · with Meryem Es-Serghini and Lobna Kadire</sub> | From the binomial model to Black–Scholes and Heston, with an Euler simulation in Python | [Demo](https://mariusrorive-del.github.io/projets.html#pricing) · [Summary](https://mariusrorive-del.github.io/synthese-finance-en.pdf) |
 | **Data analysis**<br><sub>INSA · with Nordine Ben Omar and Emmanuel-Prince Kamana</sub> | Member profiles in a gym: PCA and clustering in R | [Summary, in French](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf) |
+| **High-performance linear algebra**<br><sub>C · OpenMP · BLAS</sub> | Parallel dense linear algebra | |
+| **Database and web application**<br><sub>personal</sub> | A relational database with complex constraints and the site built on it, coded in Django and PHP, deployed and hosted | [Details](https://mariusrorive-del.github.io/projets.html#web) |
+| **Hydrogen in aviation**<br><sub>Airbus internship · 2022</sub> | How hydrogen could be integrated into airliners: a technical study, written and presented | [Details](https://mariusrorive-del.github.io/projets.html#hydrogene) |
+| **Weather balloon**<br><sub>with CNRS</sub> | A stratospheric balloon experiment | [Details](https://mariusrorive-del.github.io/projets.html#ballon) |
 
-Also: **high-performance linear algebra** (parallel dense linear algebra with OpenMP and BLAS) · a **database and web application** (PostgreSQL, Django and PHP, deployed and hosted) · a **weather balloon** experiment with CNRS · a study on **hydrogen in aviation**, presented during my Airbus internship.
+<sub>Every project in detail, with its method and how its results were checked: [mariusrorive-del.github.io/projets.html](https://mariusrorive-del.github.io/projets.html)</sub>
 
 ### Toolbox
 
