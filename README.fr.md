@@ -18,7 +18,7 @@
 
 ### En bref
 
-Élève ingénieur en 4ᵉ année de **Mathématiques Appliquées** à l'**INSA Toulouse** (promo 2028). Je travaille sur la modélisation stochastique, les méthodes numériques et le calcul haute performance, et sur leurs applications aux grands modèles de langage (LLM).
+20 ans, élève ingénieur en 4ᵉ année de **Mathématiques Appliquées** à l'**INSA Toulouse** (promo 2028). Je travaille sur la modélisation stochastique, les méthodes numériques et le calcul haute performance, et sur leurs applications aux grands modèles de langage (LLM).
 
 ### Projets
 
@@ -28,6 +28,7 @@
 | **Mini-LLM**<br><sub>en cours · personnel</sub> | Petit modèle de langage de type GPT, codé et entraîné depuis zéro en PyTorch, pour comprendre l'attention et l'entraînement des transformeurs | [Code](https://github.com/mariusrorive-del/mini-llm) |
 | **Gridworld**<br><sub>INSA · à sept</sub> | Jeu sur grille en Python, architecture modèle-vue-contrôleur, développé avec pull requests, revue de code, pytest et GitHub Actions. Ma part : ennemis et système de tours, niveaux du chapitre 2, chaîne de livraison, image Docker | [Jouer dans le navigateur](https://mariusrorive-del.github.io/gridworld/) · [Code](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD) |
 | **Modèle de Heston**<br><sub>personnel</sub> | Notebook Python sur la volatilité stochastique : simulation, prix d'un call par Fourier et par Monte-Carlo, smile de volatilité | [Notebook](https://github.com/mariusrorive-del/heston) |
+| **Régimes de marché et chaînes de Markov**<br><sub>personnel</sub> | L'effet des annonces tarifaires sur les régimes de marché : chaîne de Markov à quatre états, logit multinomial, distribution stationnaire et temps de retour au calme, vérifiés par Monte-Carlo | [Détails](https://mariusrorive-del.github.io/projets.html#markov) · [Notebook](https://github.com/mariusrorive-del/regimes-markov/blob/main/approche.ipynb) |
 | **Recuit simulé**<br><sub>INSA · avec Khanh-Hoang Duong</sub> | Le voyageur de commerce par chaînes de Markov, mesures de Gibbs et schémas de refroidissement | [Démo](https://mariusrorive-del.github.io/projets.html#recuit) · [Résumé](https://mariusrorive-del.github.io/resume-recuit-simule.pdf) · [Rapport](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf) |
 | **Pricing de produits dérivés**<br><sub>INSA · avec Meryem Es-Serghini et Lobna Kadire</sub> | Du modèle binomial à Black–Scholes et Heston, avec une simulation par Euler en Python | [Démo](https://mariusrorive-del.github.io/projets.html#pricing) · [Synthèse](https://mariusrorive-del.github.io/synthese-finance.pdf) |
 | **Analyse de données**<br><sub>INSA · avec Nordine Ben Omar et Emmanuel-Prince Kamana</sub> | Profils des adhérents d'une salle de sport : ACP et classification en R | [Résumé](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf) |

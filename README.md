@@ -18,7 +18,7 @@
 
 ### About me
 
-4th-year engineering student in **Applied Mathematics** at **INSA Toulouse** (class of 2028). I work on stochastic modelling, numerical methods and high-performance computing, and on how they apply to large language models (LLMs).
+20 years old, 4th-year engineering student in **Applied Mathematics** at **INSA Toulouse** (class of 2028). I work on stochastic modelling, numerical methods and high-performance computing, and on how they apply to large language models (LLMs).
 
 ### Projects
 
@@ -28,6 +28,7 @@
 | **Mini-LLM**<br><sub>ongoing · personal</sub> | A small GPT-style language model, written and trained from scratch in PyTorch, to understand attention and how transformers are trained | [Code](https://github.com/mariusrorive-del/mini-llm) |
 | **Gridworld**<br><sub>INSA · team of 7</sub> | Grid game in Python with a model-view-controller design, built with pull requests, code review, pytest and GitHub Actions. My part: enemies and turn system, chapter 2 levels, delivery workflow, Docker image | [Play in the browser](https://mariusrorive-del.github.io/gridworld/) · [Code](https://github.com/mariusrorive-del/INSA_PROJECT_GRIDWORLD) |
 | **Heston model**<br><sub>personal</sub> | Python notebook on stochastic volatility: simulation, call price by Fourier and by Monte Carlo, volatility smile | [Notebook](https://github.com/mariusrorive-del/heston) |
+| **Market regimes and Markov chains**<br><sub>personal</sub> | How tariff announcements move markets between regimes: a four-state Markov chain, a multinomial logit, stationary distribution and time back to calm, checked by Monte Carlo | [Details](https://mariusrorive-del.github.io/projets.html#markov) · [Notebook, in French](https://github.com/mariusrorive-del/regimes-markov/blob/main/approche.ipynb) |
 | **Simulated annealing**<br><sub>INSA · with Khanh-Hoang Duong</sub> | The travelling salesman by Markov chains, Gibbs measures and cooling schedules | [Demo](https://mariusrorive-del.github.io/projets.html#recuit) · [Summary](https://mariusrorive-del.github.io/resume-recuit-simule-en.pdf) · [Report, in French](https://mariusrorive-del.github.io/rapport-recuit-simule.pdf) |
 | **Derivatives pricing**<br><sub>INSA · with Meryem Es-Serghini and Lobna Kadire</sub> | From the binomial model to Black–Scholes and Heston, with an Euler simulation in Python | [Demo](https://mariusrorive-del.github.io/projets.html#pricing) · [Summary](https://mariusrorive-del.github.io/synthese-finance-en.pdf) |
 | **Data analysis**<br><sub>INSA · with Nordine Ben Omar and Emmanuel-Prince Kamana</sub> | Member profiles in a gym: PCA and clustering in R | [Summary, in French](https://mariusrorive-del.github.io/resume-analyse-donnees.pdf) |
